@@ -1,24 +1,16 @@
-### Hi there 👋 I'm Hisham Mahmoud
+# Hisham Mahmoud
+**Senior BI Engineer & Data Analyst**
 
-🏦 **Data Analyst** specializing in Financial Analytics & Business Intelligence
+5+ years delivering enterprise data solutions across Banking, Fintech, and Logistics in Egypt, UAE, Saudi Arabia, and Germany.
 
-💡 I build enterprise-grade dashboards that turn raw financial data into actionable insights — covering P&L, credit risk, marketing analytics, and forecasting.
+## Stack
+Power BI · DAX · SQL Server · SSIS · Informatica · Python · Data Warehouse Design
 
-🛠 **Tech Stack**
-- **Power BI** — Advanced DAX · Custom Visuals · Deneb/Vega-Lite
-- **SQL Server** — Data Warehousing · Star Schema · ETL
-- **Python** — Data Analysis · Automation
-- **Excel** — Financial Modeling · VBA
+## Experience
+- **Synechron** — BI Engineer (Emirates NBD, Dubai)
+- **AMAN Holding** — Senior Data Analyst
+- **Elham** — Data Analyst (KSA, Remote)
+- **Xten** — Power BI Specialist (Germany, Remote)
 
-📊 **What I build**
-- NeoBank Intelligence Suite — 5-page financial dashboard (3.55B EGP portfolio)
-- Credit Risk Dashboards — NPL · DPD Aging · Provision Analysis
-- P&L Deep Dive Reports — Revenue · EBITDA · Margin Analysis
-- Marketing Analytics — CAC · LTV · Funnel · Channel Performance
-
-🌍 Based in Egypt · Open to remote opportunities
-
-📫 **Let's connect**
-- 💼 [LinkedIn](https://www.linkedin.com/in/hiisham-mahmooud)
-- 📧 hiishammahmooud@gmail.com
-- 📱 +201050542047
+## Portfolio
+[databyhisham.com](https://databyhisham.com)
